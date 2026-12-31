@@ -14,7 +14,7 @@ My goal is to connect with like-minded teammates who are passionate about innova
 <p align="left">
 <a href="https://github.com/rushyaayt" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="rushyaayt" height="30" width="40" /></a>
 <a href="https://instagram.com/@well.rushikesh_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="@well.rushikesh_" height="30" width="40" /></a>
-<a href="https://youtube.com/@NonSharowmc" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="@NonSharow" height="30" width="40" /></a>
+<a href="https://youtube.com/@iamrejoinin" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="@NonSharow" height="30" width="40" /></a>
   
 </p>
 
