@@ -29,4 +29,3 @@ My goal is to connect with like-minded teammates who are passionate about innova
 
 
 
-
